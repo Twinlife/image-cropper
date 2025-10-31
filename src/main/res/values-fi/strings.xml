@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="crop_image_activity_title"></string>
+    <string name="crop_image_menu_rotate_left">Kierrä vastapäivään</string>
+    <string name="crop_image_menu_rotate_right">Kiertää</string>
+    <string name="crop_image_menu_crop">Crop</string>
+    <string name="crop_image_menu_flip">Voltti</string>
+    <string name="crop_image_menu_flip_horizontally">Käännä vaakasuoraan</string>
+    <string name="crop_image_menu_flip_vertically">Käännä pystysuoraan</string>
+
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="crop_image_activity_title"></string>
+    <string name="crop_image_menu_rotate_left">Drej til venstre</string>
+    <string name="crop_image_menu_rotate_right">Drej til højre</string>
+    <string name="crop_image_menu_crop">Afgrøde</string>
+    <string name="crop_image_menu_flip">Vend</string>
+    <string name="crop_image_menu_flip_horizontally">Vend vandret</string>
+    <string name="crop_image_menu_flip_vertically">Vend lodret</string>
+
+</resources>

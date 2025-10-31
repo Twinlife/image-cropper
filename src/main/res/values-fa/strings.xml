@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crop_image_menu_rotate_left">چرخش در جهت عقربه های ساعت</string>
+    <string name="crop_image_menu_rotate_right">چرخش</string>
+    <string name="crop_image_menu_crop">بریدن (کراپ)</string>
+    <string name="crop_image_menu_flip">آیینه کردن</string>
+    <string name="crop_image_menu_flip_horizontally">آیینه کردن به صورت افقی</string>
+    <string name="crop_image_menu_flip_vertically">آیینه کردن به صورت عمودی</string>
+</resources>
