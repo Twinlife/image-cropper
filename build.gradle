@@ -1,11 +1,10 @@
 plugins {
     id 'com.android.library'
-    alias libs.plugins.kotlin.android
 }
 
 android {
     compileSdkVersion libs.versions.compile.sdk.version.get()
-    namespace 'com.theartofdev.edmodo.cropper'
+    namespace = 'com.theartofdev.edmodo.cropper'
 
     defaultConfig {
         minSdkVersion libs.versions.min.sdk.version.get() as int
